@@ -5,6 +5,7 @@ import { WhatsAppForm } from "./components/WhatsAppForm";
 import { WhatsAppModal } from "./components/WhatsAppModal";
 import { QRModal } from "./components/QRModal";
 import { CopyNotification } from "./components/CopyNotification";
+import { SiteFooter } from "./components/SiteFooter";
 import { Country } from "./types";
 import { countries } from "./data/countries";
 import Historial from "./components/Historial";
@@ -116,9 +117,8 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col dark:bg-gray-900 bg-gray-100 transition-colors duration-200">
-      <div className="container mx-auto p-4 grow">
-       
-        <div className="flex flex-col md:flex-row items-start justify-center space-y-4 md:space-y-0 md:space-x-6">
+      <div className="container mx-auto p-4 grow flex flex-col justify-center">
+        <div className="flex flex-col md:flex-row items-center md:items-start justify-center gap-4 md:gap-6">
           <WhatsAppForm
             selectedCountry={selectedCountry}
             setSelectedCountry={setSelectedCountry}
@@ -162,6 +162,7 @@ export default function Home() {
           message={message}
         />
       </div>
+      <SiteFooter />
     </div>
   );
 }
